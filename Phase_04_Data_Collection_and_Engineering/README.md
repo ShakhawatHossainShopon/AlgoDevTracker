@@ -1,4 +1,4 @@
-# Phase 07: Data Collection & Engineering
+# Phase 04: Data Collection & Engineering
 
 ## 📚 Syllabus Topics Covered
 - [ ] Data Collection Fundamentals
@@ -16,6 +16,9 @@
 - [ ] Automated Data Collection
 - [ ] Data Quality Monitoring
 - [ ] Working with Large Datasets
+- [ ] yfinance (Stock & Index Market Data)
+- [ ] ccxt (Crypto Exchange APIs)
+- [ ] MetaTrader5 (MT5) Python API
 
 ## 🚀 Projects in this Phase
 - [Project_01_Automated_ETL_Pipeline_Public_APIs](./Project_01_Automated_ETL_Pipeline_Public_APIs/): **Automated ETL Pipeline from Public APIs** (General)

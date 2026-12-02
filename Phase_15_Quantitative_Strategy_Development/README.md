@@ -15,6 +15,7 @@
 - [ ] Multi-Asset Strategy Research
 - [ ] Strategy Optimization
 - [ ] Portfolio Strategy Design
+- [ ] FinRL (Deep Reinforcement Learning for Trading)
 
 ## 🚀 Projects in this Phase
 - [Project_01_Rule_Based_Decision_Support_System](./Project_01_Rule_Based_Decision_Support_System/): **Rule-Based Decision Support System** (General)

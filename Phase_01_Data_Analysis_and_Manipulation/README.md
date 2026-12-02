@@ -6,8 +6,8 @@
 - [x] Array Indexing and Slicing
 - [x] Broadcasting
 - [x] Vectorization
-- [ ] Aggregation
-- [ ] Linear Algebra by NumPy
+- [x] Aggregation
+- [x] Linear Algebra by NumPy
 - [ ] Pandas Fundamentals
 - [ ] Series and DataFrames
 - [ ] Data Selection and Filtering

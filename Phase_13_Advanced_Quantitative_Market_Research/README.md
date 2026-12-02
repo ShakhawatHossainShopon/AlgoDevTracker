@@ -1,4 +1,4 @@
-# Phase 14: Advanced Quantitative Market Research
+# Phase 13: Advanced Quantitative Market Research
 
 ## 📚 Syllabus Topics Covered
 - [ ] Market Microstructure

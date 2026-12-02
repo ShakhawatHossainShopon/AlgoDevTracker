@@ -1,4 +1,4 @@
-# Phase 10: Machine Learning Algorithms
+# Phase 07: Machine Learning Algorithms
 
 ## 📚 Syllabus Topics Covered
 - [ ] Linear Regression

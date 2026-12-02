@@ -17,6 +17,8 @@
 - [ ] Risk-Adjusted Performance
 - [ ] Kelly Criterion
 - [ ] Portfolio Optimization
+- [ ] QuantStats (Tear Sheets & Performance Analytics)
+- [ ] PyPortfolioOpt (Portfolio Optimization)
 
 ## 🚀 Projects in this Phase
 - [Project_01_Operational_Performance_Evaluation_Dashboard](./Project_01_Operational_Performance_Evaluation_Dashboard/): **Operational Performance Evaluation Dashboard** (General)

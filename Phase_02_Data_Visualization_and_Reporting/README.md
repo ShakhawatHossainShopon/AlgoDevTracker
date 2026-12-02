@@ -1,4 +1,4 @@
-# Phase 05: Data Visualization & Reporting
+# Phase 02: Data Visualization & Reporting
 
 ## 📚 Syllabus Topics Covered
 - [ ] Matplotlib Fundamentals
@@ -16,6 +16,8 @@
 - [ ] Dashboard Fundamentals
 - [ ] Data Storytelling
 - [ ] Reporting and Insights
+- [ ] Seaborn Fundamentals
+- [ ] Plotly (Interactive Charts)
 
 ## 🚀 Projects in this Phase
 - [Project_01_Interactive_Business_Analytics_Dashboard](./Project_01_Interactive_Business_Analytics_Dashboard/): **Interactive Business Analytics Dashboard** (General)

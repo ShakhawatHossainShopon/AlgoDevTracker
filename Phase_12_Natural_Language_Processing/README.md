@@ -1,4 +1,4 @@
-# Phase 13: Natural Language Processing
+# Phase 12: Natural Language Processing
 
 ## 📚 Syllabus Topics Covered
 - [ ] NLP Fundamentals

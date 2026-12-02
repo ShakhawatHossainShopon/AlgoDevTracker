@@ -1,4 +1,4 @@
-# Phase 06: SQL & Database Management
+# Phase 03: SQL & Database Management
 
 ## 📚 Syllabus Topics Covered
 - [ ] Database Fundamentals

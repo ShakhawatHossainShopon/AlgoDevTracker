@@ -1,4 +1,4 @@
-# Phase 09: Machine Learning Fundamentals
+# Phase 06: Machine Learning Fundamentals
 
 ## 📚 Syllabus Topics Covered
 - [ ] Introduction to Machine Learning
@@ -17,6 +17,8 @@
 - [ ] Feature Importance
 - [ ] Hyperparameter Tuning
 - [ ] Model Evaluation
+- [ ] Scikit-learn Fundamentals & Pipelines
+- [ ] Optuna (Hyperparameter Tuning)
 
 ## 🚀 Projects in this Phase
 - [Project_01_Customer_Churn_Prediction_Supervised_ML](./Project_01_Customer_Churn_Prediction_Supervised_ML/): **Customer Churn Prediction with Supervised ML** (General)

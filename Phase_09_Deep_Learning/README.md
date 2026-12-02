@@ -1,4 +1,4 @@
-# Phase 12: Deep Learning
+# Phase 09: Deep Learning
 
 ## 📚 Syllabus Topics Covered
 - [ ] Neural Network Fundamentals
@@ -10,8 +10,6 @@
 - [ ] Optimizers
 - [ ] Gradient Descent
 - [ ] Tensor Fundamentals
-- [ ] TensorFlow and Keras
-- [ ] PyTorch Fundamentals
 - [ ] Artificial Neural Networks (ANN)
 - [ ] Convolutional Neural Networks (CNN)
 - [ ] Recurrent Neural Networks (RNN)

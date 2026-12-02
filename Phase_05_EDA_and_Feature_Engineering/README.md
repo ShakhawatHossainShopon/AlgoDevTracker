@@ -1,4 +1,4 @@
-# Phase 08: Exploratory Data Analysis & Feature Engineering
+# Phase 05: Exploratory Data Analysis & Feature Engineering
 
 ## 📚 Syllabus Topics Covered
 - [ ] EDA Fundamentals
@@ -16,6 +16,7 @@
 - [ ] Missing Data Strategies
 - [ ] Dimensionality Reduction
 - [ ] Principal Component Analysis (PCA)
+- [ ] TA-Lib & pandas-ta (Technical Indicators)
 
 ## 🚀 Projects in this Phase
 - [Project_01_Customer_Churn_EDA_Feature_Engineering](./Project_01_Customer_Churn_EDA_Feature_Engineering/): **Customer Churn EDA & Feature Engineering System** (General)

@@ -15,6 +15,8 @@
 - [ ] Portfolio Backtesting
 - [ ] Backtesting Optimization
 - [ ] Execution Assumptions
+- [ ] VectorBT (Vectorized Backtesting)
+- [ ] Backtrader & Backtesting.py
 
 ## 🚀 Projects in this Phase
 - [Project_01_Python_Event_Simulation_Engine](./Project_01_Python_Event_Simulation_Engine/): **Python Event Simulation Engine** (General)

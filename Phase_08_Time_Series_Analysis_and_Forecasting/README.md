@@ -1,4 +1,4 @@
-# Phase 11: Time-Series Analysis & Forecasting
+# Phase 08: Time-Series Analysis & Forecasting
 
 ## 📚 Syllabus Topics Covered
 - [ ] Time-Series Fundamentals
@@ -17,6 +17,8 @@
 - [ ] Rolling Forecasting
 - [ ] Walk-Forward Validation
 - [ ] Forecasting with Machine Learning
+- [ ] statsmodels (ARIMA & Statistical Forecasting)
+- [ ] arch (GARCH Volatility Modeling)
 
 ## 🚀 Projects in this Phase
 - [Project_01_Sales_Demand_Forecasting_System](./Project_01_Sales_Demand_Forecasting_System/): **Time-Series Forecasting System for Sales & Demand** (General)
