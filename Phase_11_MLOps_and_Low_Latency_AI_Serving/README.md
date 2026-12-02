@@ -1,19 +1,21 @@
 # Phase 11: MLOps & Low-Latency AI Model Serving
 
-> Serving scalping-ready ONNX models via FastAPI/Docker, tracking with MLflow, monitoring live drift & automating retraining.
+> Production AI serving stack: ONNX Runtime for scalping speed, FastAPI, Docker, MLflow, Evidently AI drift detection & Redis.
+
+**🧰 Core Libraries:** `onnxruntime` · `fastapi` · `uvicorn` · `mlflow` · `evidently` · `redis` · `docker` · `loguru` · `python-telegram-bot`
 
 ## 📚 Syllabus Topics Covered
-- [ ] Model Serialization & Ultra-Fast Inference with ONNX Runtime (Scalping Latency)
-- [ ] Feature Store & Live-vs-Offline Feature Parity (Zero Training-Serving Skew)
-- [ ] Model Versioning, Artifact Registry & Experiment Tracking (MLflow)
-- [ ] Low-Latency Prediction Microservice with FastAPI & WebSockets
+- [ ] Model Export & Sub-Millisecond Inference with onnx & onnxruntime (Scalping Speed)
+- [ ] Real-Time Feature Caching & Live-vs-Offline Feature Parity with redis & polars
+- [ ] Model Versioning, Artifact Registry & Experiment Tracking with mlflow
+- [ ] Low-Latency Prediction Microservice with fastapi, uvicorn & websockets
 - [ ] Containerizing AI Trading Services with Docker & Docker Compose
-- [ ] Real-Time Feature Distribution & Data Drift Detection
-- [ ] Live Concept Drift & AI Signal Alpha Decay Monitoring
-- [ ] Automated Scheduled & Trigger-Based Model Retraining Pipelines
-- [ ] Shadow Deployment & Champion-Challenger Live Model Testing
-- [ ] Structured Logging, Telemetry Metrics & Alerting (Telegram / Discord)
-- [ ] Secrets Management, Broker API Security & Infrastructure Hardening
+- [ ] Real-Time Feature Distribution & Data Drift Detection with evidently
+- [ ] Live Concept Drift & AI Signal Alpha Decay Monitoring with evidently & mlflow
+- [ ] Automated Scheduled & Trigger-Based Retraining Pipelines with apscheduler / prefect
+- [ ] Shadow Deployment & Champion-Challenger Live Model Testing with mlflow
+- [ ] Structured Logging, Telemetry & Real-Time Alerts with loguru & python-telegram-bot
+- [ ] Secrets Management (python-dotenv), Broker API Security & Infrastructure Hardening
 
 ## 🚀 Capstone Project
-- **Trading System Capstone:** Deploy a containerized low-latency ONNX + FastAPI + MLflow AI Signal Service with live feature/concept drift detection and Telegram alerts.
+- **Trading System Capstone:** Deploy a containerized low-latency onnxruntime + fastapi + redis + mlflow + evidently AI Signal Service with Telegram drift alerts.

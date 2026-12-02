@@ -397,6 +397,34 @@
             .project-row .radio-checker-group { width: 100%; }
             table { display: block; overflow-x: auto; white-space: nowrap; font-size: 0.78rem; }
         }
+    
+        .lib-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.35rem;
+            margin: -0.5rem 0 0.9rem 0;
+            padding: 0.45rem 0.65rem;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+        }
+        .lib-label {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #475569;
+            margin-right: 0.2rem;
+        }
+        .lib-chip {
+            font-family: "Consolas", "Fira Code", monospace;
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: #1d4ed8;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 0.12rem 0.45rem;
+            border-radius: 9999px;
+        }
     </style>
 </head>
 <body><div class="container"><div class="sticky-tracker-bar">
@@ -415,10 +443,10 @@
 </div><header>
 <h1>Full-AI Systematic Trading System Roadmap</h1>
 <div class="meta-box">
-<strong>Goal:</strong> Build a production-grade Full-AI Systematic Trading Engine with dedicated mastery phases for <strong>Scalping (M1/M5)</strong>, <strong>Intraday (M15/H1)</strong> &amp; <strong>Swing (H4/D1)</strong> across <strong>Forex, Indices, Gold, Crypto &amp; Blue-Chip Stocks</strong> — zero long-term buy-and-hold investing.
+<strong>Goal:</strong> Build a library-first, production-grade Full-AI Systematic Trading Engine with dedicated mastery phases for <strong>Scalping (M1/M5)</strong>, <strong>Intraday (M15/H1)</strong> &amp; <strong>Swing (H4/D1)</strong> across <strong>Forex, Indices, Gold, Crypto &amp; Blue-Chip Stocks</strong> — zero long-term investing, zero reinventing the wheel from scratch.
 </div>
 <div class="meta-box">
-<strong>Approach:</strong> Market APIs &amp; Financial ML → Liquidity &amp; Microstructure → Microsoft Qlib → Strategy Foundations → Scalping AI → Intraday AI → Swing AI → Backtesting Engine → Risk Analytics → Validation → Low-Latency MLOps → 24/7 Live Execution.
+<strong>Core Library Stack:</strong> <code>MetaTrader5</code> · <code>ccxt.pro</code> · <code>alpaca-py</code> · <code>polars</code> · <code>TA-Lib</code> · <code>pandas-ta</code> · <code>smartmoneyconcepts</code> · <code>hmmlearn</code> · <code>pykalman</code> · <code>pyqlib</code> · <code>lightgbm</code> · <code>torch</code> · <code>FinBERT</code> · <code>finrl</code> · <code>vectorbt</code> · <code>nautilus_trader</code> · <code>quantstats</code> · <code>optuna</code> · <code>onnxruntime</code> · <code>fastapi</code> · <code>mlflow</code> · <code>evidently</code> · <code>redis</code> · <code>streamlit</code>
 </div>
 <div class="sync-container" style="margin-top: 0.65rem;">
 <span id="cloud-sync-status" style="display:inline-flex; align-items:center; gap:0.35rem; font-size:0.8rem; font-weight:700; padding:0.25rem 0.75rem; border-radius:20px; background:#ecfdf5; color:#065f46; border:1px solid #a7f3d0;">
@@ -428,9 +456,23 @@
 </header>
 <div class="phase-card">
 <div class="phase-title">PHASE 01 — Algo Trading Fundamentals &amp; Market Data APIs</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">MetaTrader5</span>
+<span class="lib-chip">ccxt</span>
+<span class="lib-chip">alpaca-py</span>
+<span class="lib-chip">yfinance</span>
+<span class="lib-chip">polars</span>
+<span class="lib-chip">plotly</span>
+<span class="lib-chip">TA-Lib</span>
+<span class="lib-chip">pandas-ta</span>
+<span class="lib-chip">statsmodels</span>
+<span class="lib-chip">arch</span>
+<span class="lib-chip">transformers (FinBERT)</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p01_t01">
-<span class="topic-name"><strong>01.</strong> MetaTrader5 (MT5) Python API (Forex, Gold &amp; Indices Data + Orders)</span>
+<span class="topic-name"><strong>01.</strong> MetaTrader5 (MT5) Python API — Forex, Gold &amp; Indices Data + Orders</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t01" type="radio" value="pending"/>
@@ -447,7 +489,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t02">
-<span class="topic-name"><strong>02.</strong> ccxt Library (Crypto REST &amp; WebSocket Live Feeds / Execution)</span>
+<span class="topic-name"><strong>02.</strong> ccxt &amp; ccxt.pro — Crypto REST &amp; WebSocket Live Feeds / Execution</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t02" type="radio" value="pending"/>
@@ -464,7 +506,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t03">
-<span class="topic-name"><strong>03.</strong> Alpaca &amp; yfinance APIs (Blue-Chip Stocks OHLCV &amp; Execution)</span>
+<span class="topic-name"><strong>03.</strong> alpaca-py &amp; yfinance — Blue-Chip Stocks OHLCV &amp; Broker Execution</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t03" type="radio" value="pending"/>
@@ -481,7 +523,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t04">
-<span class="topic-name"><strong>04.</strong> Tick Data, Order Book (L1/L2) &amp; Multi-Timeframe OHLCV Alignment (M1–D1)</span>
+<span class="topic-name"><strong>04.</strong> Fast Tick, Order Book (L1/L2) &amp; Multi-Timeframe OHLCV Processing with polars &amp; pandas</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t04" type="radio" value="pending"/>
@@ -498,7 +540,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t05">
-<span class="topic-name"><strong>05.</strong> Trading Sessions &amp; High-Impact Macro News Filtering (Asian / London / NY / FOMC / CPI)</span>
+<span class="topic-name"><strong>05.</strong> Trading Sessions &amp; High-Impact Macro Calendar Filtering (pytz / pandas_market_calendars)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t05" type="radio" value="pending"/>
@@ -515,7 +557,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t06">
-<span class="topic-name"><strong>06.</strong> Interactive Financial &amp; Candlestick Visualization (Plotly)</span>
+<span class="topic-name"><strong>06.</strong> Interactive Financial &amp; Candlestick Visualization with plotly &amp; mplfinance</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t06" type="radio" value="pending"/>
@@ -532,7 +574,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t07">
-<span class="topic-name"><strong>07.</strong> Technical Feature Extraction with TA-Lib &amp; pandas-ta</span>
+<span class="topic-name"><strong>07.</strong> 150+ Technical Indicators in 1 Line with TA-Lib &amp; pandas-ta</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t07" type="radio" value="pending"/>
@@ -549,7 +591,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t08">
-<span class="topic-name"><strong>08.</strong> Financial Feature Engineering (Log-Returns, ATR, Realized Volatility, Session Features)</span>
+<span class="topic-name"><strong>08.</strong> Financial Feature Engineering (Log-Returns, ATR, Realized Volatility) with numpy &amp; polars</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t08" type="radio" value="pending"/>
@@ -566,7 +608,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t09">
-<span class="topic-name"><strong>09.</strong> Triple-Barrier Labeling &amp; Target Engineering for Scalping, Intraday &amp; Swing</span>
+<span class="topic-name"><strong>09.</strong> Triple-Barrier Labeling &amp; Target Engineering for Scalping, Intraday &amp; Swing (numba / pandas)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t09" type="radio" value="pending"/>
@@ -583,7 +625,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t10">
-<span class="topic-name"><strong>10.</strong> Preventing Look-Ahead Bias &amp; Purged Chronological Splits (Purged K-Fold / Embargo)</span>
+<span class="topic-name"><strong>10.</strong> Preventing Look-Ahead Bias &amp; Purged Chronological Splits with scikit-learn (TimeSeriesSplit)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t10" type="radio" value="pending"/>
@@ -600,7 +642,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t11">
-<span class="topic-name"><strong>11.</strong> Statistical Time-Series Tools: statsmodels (Stationarity/ADF) &amp; arch (GARCH Volatility)</span>
+<span class="topic-name"><strong>11.</strong> Stationarity, ADF &amp; Volatility Modeling with statsmodels &amp; arch (GARCH)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t11" type="radio" value="pending"/>
@@ -617,7 +659,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p01_t12">
-<span class="topic-name"><strong>12.</strong> Financial News &amp; Macro Event Sentiment Pipeline (FinBERT)</span>
+<span class="topic-name"><strong>12.</strong> Financial News &amp; Macro Sentiment Pipeline with Hugging Face transformers (ProsusAI/finbert)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p01_t12" type="radio" value="pending"/>
@@ -636,7 +678,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p01_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build a multi-market historical &amp; real-time data ingestion + leakage-free financial feature pipeline across MT5 (Forex/Gold/Indices), ccxt (Crypto) &amp; Blue-Chip Stocks.
+<strong>Capstone Project (Trading Engine):</strong> Build a multi-market historical &amp; live data + feature pipeline using MetaTrader5, ccxt, alpaca-py, polars, TA-Lib &amp; FinBERT.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -656,9 +698,20 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 02 — Liquidity, Market Microstructure &amp; Quant Research</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">smartmoneyconcepts</span>
+<span class="lib-chip">hmmlearn</span>
+<span class="lib-chip">pykalman</span>
+<span class="lib-chip">alphalens-reloaded</span>
+<span class="lib-chip">shap</span>
+<span class="lib-chip">statsmodels</span>
+<span class="lib-chip">scipy</span>
+<span class="lib-chip">pandas-ta</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p02_t01">
-<span class="topic-name"><strong>01.</strong> Market Microstructure Basics (Bid-Ask Spread, Tick Size &amp; Slippage Mechanics)</span>
+<span class="topic-name"><strong>01.</strong> Market Microstructure Analytics (Bid-Ask Spread, Tick Size &amp; Slippage) with polars &amp; scipy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t01" type="radio" value="pending"/>
@@ -675,7 +728,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t02">
-<span class="topic-name"><strong>02.</strong> Order Book Depth, Liquidity Imbalance &amp; Orderflow Dynamics</span>
+<span class="topic-name"><strong>02.</strong> Order Book Depth, Liquidity Imbalance &amp; Trade Tape Delta with ccxt.pro &amp; numpy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t02" type="radio" value="pending"/>
@@ -692,7 +745,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t03">
-<span class="topic-name"><strong>03.</strong> Session Liquidity Mapping (Asian / London / NY Highs, Lows &amp; Liquidity Sweeps)</span>
+<span class="topic-name"><strong>03.</strong> Automated Liquidity Sweeps, BOS/CHoCH, FVG &amp; Order Blocks with smartmoneyconcepts</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t03" type="radio" value="pending"/>
@@ -709,7 +762,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t04">
-<span class="topic-name"><strong>04.</strong> VWAP, Anchored VWAP &amp; Intraday Volume Profile Features</span>
+<span class="topic-name"><strong>04.</strong> VWAP, Anchored VWAP &amp; Intraday Volume Profile Extraction with pandas-ta &amp; TA-Lib</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t04" type="radio" value="pending"/>
@@ -726,7 +779,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t05">
-<span class="topic-name"><strong>05.</strong> Volatility Clustering &amp; Expansion Cycles</span>
+<span class="topic-name"><strong>05.</strong> Volatility Clustering &amp; Expansion Cycles with arch &amp; statsmodels</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t05" type="radio" value="pending"/>
@@ -743,7 +796,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t06">
-<span class="topic-name"><strong>06.</strong> Short-Horizon Micro-Momentum &amp; Mean Reversion Research</span>
+<span class="topic-name"><strong>06.</strong> Short-Horizon Micro-Momentum &amp; Mean-Reversion Edge Testing with scipy &amp; numba</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t06" type="radio" value="pending"/>
@@ -760,7 +813,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t07">
-<span class="topic-name"><strong>07.</strong> Multi-Timeframe Trend &amp; Reversal Statistical Edge Discovery</span>
+<span class="topic-name"><strong>07.</strong> Multi-Timeframe Trend &amp; Reversal Statistical Edge Discovery with pandas-ta &amp; scipy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t07" type="radio" value="pending"/>
@@ -777,7 +830,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t08">
-<span class="topic-name"><strong>08.</strong> AI Market Regime Detection (Hidden Markov Models &amp; Clustering)</span>
+<span class="topic-name"><strong>08.</strong> AI Market Regime Detection (Hidden Markov Models &amp; Clustering) with hmmlearn &amp; scikit-learn</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t08" type="radio" value="pending"/>
@@ -794,7 +847,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t09">
-<span class="topic-name"><strong>09.</strong> Noise Filtering &amp; Dynamic Signal Smoothing (Kalman Filters)</span>
+<span class="topic-name"><strong>09.</strong> Noise Filtering &amp; Dynamic Signal Smoothing with pykalman / filterpy (Kalman Filters)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t09" type="radio" value="pending"/>
@@ -811,7 +864,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t10">
-<span class="topic-name"><strong>10.</strong> Cross-Asset Intermarket Relationships (DXY vs Gold/Forex, US30/NAS100, BTC/ETH)</span>
+<span class="topic-name"><strong>10.</strong> Cross-Asset Intermarket Correlation (DXY vs Gold/Forex, US30/NAS100, BTC/ETH) with scipy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t10" type="radio" value="pending"/>
@@ -828,7 +881,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t11">
-<span class="topic-name"><strong>11.</strong> Cointegration &amp; Short-Term Statistical Arbitrage / Pairs Signals</span>
+<span class="topic-name"><strong>11.</strong> Cointegration &amp; Short-Term Statistical Arbitrage / Pairs Signals with statsmodels</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t11" type="radio" value="pending"/>
@@ -845,7 +898,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p02_t12">
-<span class="topic-name"><strong>12.</strong> Feature Importance, Information Coefficient (IC / RankIC) &amp; Alpha Decay Analysis</span>
+<span class="topic-name"><strong>12.</strong> Feature Importance, IC / RankIC &amp; Alpha Decay Analysis with shap &amp; alphalens-reloaded</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p02_t12" type="radio" value="pending"/>
@@ -864,7 +917,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p02_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build a multi-timeframe liquidity, regime detection &amp; microstructure research engine for XAUUSD, US30 &amp; BTC/USDT.
+<strong>Capstone Project (Trading Engine):</strong> Build a multi-timeframe liquidity, regime &amp; alpha research engine for XAUUSD, US30 &amp; BTC using smartmoneyconcepts, hmmlearn, pykalman &amp; alphalens-reloaded.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -884,9 +937,18 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 03 — Microsoft Qlib — AI Alpha &amp; Quantitative Research Platform</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">pyqlib (qlib)</span>
+<span class="lib-chip">lightgbm</span>
+<span class="lib-chip">xgboost</span>
+<span class="lib-chip">catboost</span>
+<span class="lib-chip">torch (PyTorch)</span>
+<span class="lib-chip">mlflow</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p03_t01">
-<span class="topic-name"><strong>01.</strong> Microsoft Qlib Architecture &amp; Environment Setup</span>
+<span class="topic-name"><strong>01.</strong> Microsoft Qlib (pyqlib) Architecture &amp; Environment Setup</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t01" type="radio" value="pending"/>
@@ -903,7 +965,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t02">
-<span class="topic-name"><strong>02.</strong> Qlib High-Speed Binary Data Layer, Calendars &amp; Instruments</span>
+<span class="topic-name"><strong>02.</strong> Qlib High-Speed Binary Data Layer, Calendars &amp; Instruments (qlib.data)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t02" type="radio" value="pending"/>
@@ -920,7 +982,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t03">
-<span class="topic-name"><strong>03.</strong> Ingesting Custom MT5, Crypto (ccxt) &amp; Blue-Chip Intraday/Daily Data into Qlib</span>
+<span class="topic-name"><strong>03.</strong> Ingesting Custom MT5, Crypto (ccxt) &amp; Blue-Chip Data via dump_bin.py</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t03" type="radio" value="pending"/>
@@ -937,7 +999,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t04">
-<span class="topic-name"><strong>04.</strong> Qlib Expression Engine &amp; Custom Alpha Factor Formulas</span>
+<span class="topic-name"><strong>04.</strong> Qlib Expression Engine &amp; Custom Alpha Formulas (ExpressionOps)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t04" type="radio" value="pending"/>
@@ -954,7 +1016,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t05">
-<span class="topic-name"><strong>05.</strong> Built-in Alpha158 &amp; Alpha360 Feature Libraries for Active Trading</span>
+<span class="topic-name"><strong>05.</strong> Built-in Alpha158 &amp; Alpha360 Factor Libraries for Active Trading</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t05" type="radio" value="pending"/>
@@ -971,7 +1033,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t06">
-<span class="topic-name"><strong>06.</strong> DataHandler, DataLoader &amp; Time-Series / Cross-Sectional Processors</span>
+<span class="topic-name"><strong>06.</strong> DataHandlerLP, DataLoader &amp; Processors (RobustZScoreNorm, CSZScoreNorm, DropnaLabel)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t06" type="radio" value="pending"/>
@@ -988,7 +1050,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t07">
-<span class="topic-name"><strong>07.</strong> Chronological Train / Validation / Test Segment Configuration</span>
+<span class="topic-name"><strong>07.</strong> Chronological Train / Validation / Test Segment Configuration (DatasetH)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t07" type="radio" value="pending"/>
@@ -1005,7 +1067,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t08">
-<span class="topic-name"><strong>08.</strong> Gradient Boosting Models in Qlib (LightGBM, XGBoost &amp; CatBoost)</span>
+<span class="topic-name"><strong>08.</strong> Gradient Boosting Models in Qlib (LGBModel, XGBModel &amp; CatBoostModel)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t08" type="radio" value="pending"/>
@@ -1022,7 +1084,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t09">
-<span class="topic-name"><strong>09.</strong> Deep Learning Models in Qlib (PyTorch LSTM, GRU, ALSTM &amp; Transformer)</span>
+<span class="topic-name"><strong>09.</strong> Deep Learning Models in Qlib (PyTorch LSTM, GRU, ALSTM, TRA &amp; Transformer)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t09" type="radio" value="pending"/>
@@ -1039,7 +1101,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t10">
-<span class="topic-name"><strong>10.</strong> AI Signal Evaluation (IC, RankIC, Signal Turnover &amp; Decay)</span>
+<span class="topic-name"><strong>10.</strong> AI Signal Evaluation with SignalRecord (IC, RankIC, ICIR &amp; Turnover)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t10" type="radio" value="pending"/>
@@ -1056,7 +1118,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t11">
-<span class="topic-name"><strong>11.</strong> Qlib Signal-Driven Strategy &amp; Execution Simulation (PortAnaRecord)</span>
+<span class="topic-name"><strong>11.</strong> Qlib Signal-Driven Strategy &amp; Backtest Simulation (PortAnaRecord &amp; SigAnaRecord)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t11" type="radio" value="pending"/>
@@ -1073,7 +1135,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p03_t12">
-<span class="topic-name"><strong>12.</strong> Automated Rolling Retraining &amp; Experiment Tracking with qrun &amp; MLflow</span>
+<span class="topic-name"><strong>12.</strong> Automated Rolling Retraining &amp; Experiment Tracking with qrun &amp; mlflow</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p03_t12" type="radio" value="pending"/>
@@ -1092,7 +1154,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p03_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Microsoft Qlib AI Alpha research pipeline on custom Blue-Chip Stock, Index &amp; Crypto datasets with automated rolling retraining.
+<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Microsoft Qlib (pyqlib) AI Alpha pipeline on custom Blue-Chip, Index &amp; Crypto data with Alpha158, LightGBM/PyTorch &amp; MLflow.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -1112,9 +1174,22 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 04 — Hands-On AI + Technical Strategy Foundations</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">scikit-learn</span>
+<span class="lib-chip">lightgbm</span>
+<span class="lib-chip">xgboost</span>
+<span class="lib-chip">catboost</span>
+<span class="lib-chip">torch</span>
+<span class="lib-chip">tensorflow</span>
+<span class="lib-chip">optuna</span>
+<span class="lib-chip">shap</span>
+<span class="lib-chip">finrl</span>
+<span class="lib-chip">stable-baselines3</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p04_t01">
-<span class="topic-name"><strong>01.</strong> Strategy Research Workflow: From Market Hypothesis to Testable AI Rules</span>
+<span class="topic-name"><strong>01.</strong> Strategy Research Workflow: From Market Hypothesis to Reproducible Pipeline (scikit-learn Pipeline)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t01" type="radio" value="pending"/>
@@ -1131,7 +1206,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t02">
-<span class="topic-name"><strong>02.</strong> Technical &amp; Liquidity Feature Engineering (Market Structure, Sweeps, VWAP, ATR &amp; Confluence)</span>
+<span class="topic-name"><strong>02.</strong> Technical &amp; Liquidity Feature Fusion (TA-Lib + pandas-ta + smartmoneyconcepts)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t02" type="radio" value="pending"/>
@@ -1148,7 +1223,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t03">
-<span class="topic-name"><strong>03.</strong> Framing the AI Task: Classification (Triple-Barrier Direction) vs Regression (Return / Volatility)</span>
+<span class="topic-name"><strong>03.</strong> Framing the AI Task: Triple-Barrier Classification vs Return/Volatility Regression</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t03" type="radio" value="pending"/>
@@ -1165,7 +1240,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t04">
-<span class="topic-name"><strong>04.</strong> First End-to-End AI Strategy (Hands-On): Technical Features + LightGBM / XGBoost / Scikit-learn</span>
+<span class="topic-name"><strong>04.</strong> First End-to-End AI Strategy (Hands-On) with scikit-learn, lightgbm &amp; xgboost</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t04" type="radio" value="pending"/>
@@ -1182,7 +1257,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t05">
-<span class="topic-name"><strong>05.</strong> Deep Learning Strategy Build (Hands-On): PyTorch / TensorFlow Sequence Models (LSTM/Transformer)</span>
+<span class="topic-name"><strong>05.</strong> Deep Learning Strategy Build (Hands-On) with PyTorch (torch.nn) &amp; TensorFlow / Keras</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t05" type="radio" value="pending"/>
@@ -1199,7 +1274,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t06">
-<span class="topic-name"><strong>06.</strong> News &amp; Macro Signal Fusion: Integrating FinBERT Sentiment &amp; High-Impact Event Filters</span>
+<span class="topic-name"><strong>06.</strong> News &amp; Macro Signal Fusion with Hugging Face transformers (FinBERT)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t06" type="radio" value="pending"/>
@@ -1216,7 +1291,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t07">
-<span class="topic-name"><strong>07.</strong> Probability-to-Signal Engineering: Confidence Thresholds, Calibration &amp; No-Trade Zones</span>
+<span class="topic-name"><strong>07.</strong> Probability Calibration &amp; Threshold Tuning with scikit-learn (CalibratedClassifierCV) &amp; optuna</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t07" type="radio" value="pending"/>
@@ -1233,7 +1308,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t08">
-<span class="topic-name"><strong>08.</strong> Meta-Labeling Architecture: Technical/Liquidity Setup Trigger + AI Win-Probability Filter</span>
+<span class="topic-name"><strong>08.</strong> Meta-Labeling Architecture: Technical Trigger + Secondary lightgbm / catboost Win-Filter</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t08" type="radio" value="pending"/>
@@ -1250,7 +1325,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t09">
-<span class="topic-name"><strong>09.</strong> Multi-Model Ensemble &amp; Regime-Adaptive AI Routing (Trending vs Ranging vs High-Volatility)</span>
+<span class="topic-name"><strong>09.</strong> Multi-Model Ensemble &amp; Regime-Adaptive Routing (Voting/Stacking + hmmlearn)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t09" type="radio" value="pending"/>
@@ -1267,7 +1342,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t10">
-<span class="topic-name"><strong>10.</strong> Precision Entry Timing &amp; Dynamic ATR / Structure-Based Stop-Loss &amp; Take-Profit Design</span>
+<span class="topic-name"><strong>10.</strong> Dynamic ATR &amp; Structure-Based Stop-Loss / Take-Profit Design (TA-Lib ATR + smartmoneyconcepts)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t10" type="radio" value="pending"/>
@@ -1284,7 +1359,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t11">
-<span class="topic-name"><strong>11.</strong> Active Trade Management: Partial Take-Profit, Break-Even, Time-Stop &amp; Dynamic Trailing Stop</span>
+<span class="topic-name"><strong>11.</strong> Active Trade Management Logic: Partial TP, Break-Even, Time-Stop &amp; Trailing Stop</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t11" type="radio" value="pending"/>
@@ -1301,7 +1376,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t12">
-<span class="topic-name"><strong>12.</strong> Volatility-Targeted Position Sizing &amp; Cross-Asset Exposure Caps (Forex/Gold/Indices Guard)</span>
+<span class="topic-name"><strong>12.</strong> Volatility-Targeted Position Sizing &amp; Correlated Exposure Caps (numpy + scipy)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t12" type="radio" value="pending"/>
@@ -1318,7 +1393,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p04_t13">
-<span class="topic-name"><strong>13.</strong> Reinforcement Learning Strategy Foundations with FinRL (PPO / SAC / A2C Agents)</span>
+<span class="topic-name"><strong>13.</strong> Reinforcement Learning Strategy Foundations with FinRL, gymnasium &amp; stable-baselines3 (PPO / SAC / A2C)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p04_t13" type="radio" value="pending"/>
@@ -1337,7 +1412,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p04_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build a modular AI + Technical Strategy Framework supporting Meta-Labeling, Ensemble Fusion, Dynamic ATR SL/TP &amp; Volatility Position Sizing.
+<strong>Capstone Project (Trading Engine):</strong> Build a modular library-driven AI + Technical Strategy Framework integrating TA-Lib, smartmoneyconcepts, LightGBM, PyTorch, Optuna &amp; FinRL.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -1357,9 +1432,21 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 05 — Full-AI Scalping Trading System Mastery (M1 / M5 / Tick)</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">MetaTrader5</span>
+<span class="lib-chip">ccxt.pro</span>
+<span class="lib-chip">polars</span>
+<span class="lib-chip">numba</span>
+<span class="lib-chip">smartmoneyconcepts</span>
+<span class="lib-chip">TA-Lib</span>
+<span class="lib-chip">lightgbm</span>
+<span class="lib-chip">torch</span>
+<span class="lib-chip">onnxruntime</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p05_t01">
-<span class="topic-name"><strong>01.</strong> Scalping Market Mechanics: Tick Frequency, Bid-Ask Spread &amp; Fee Survival Math</span>
+<span class="topic-name"><strong>01.</strong> Scalping Market Mechanics: Tick Frequency, Dynamic Spread &amp; Fee Survival Math (polars + numba)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t01" type="radio" value="pending"/>
@@ -1376,7 +1463,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t02">
-<span class="topic-name"><strong>02.</strong> L1/L2 Order Book Imbalance, Bid-Ask Pressure &amp; Trade Tape Delta Features</span>
+<span class="topic-name"><strong>02.</strong> L1/L2 Order Book Imbalance &amp; Trade Tape Delta Features with ccxt.pro &amp; numpy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t02" type="radio" value="pending"/>
@@ -1393,7 +1480,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t03">
-<span class="topic-name"><strong>03.</strong> M1/M5 Micro-Liquidity Sweeps, Equal Highs/Lows &amp; Stop-Hunt Detection</span>
+<span class="topic-name"><strong>03.</strong> M1/M5 Micro-Liquidity Sweeps &amp; Stop-Hunt Detection with smartmoneyconcepts &amp; numba</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t03" type="radio" value="pending"/>
@@ -1410,7 +1497,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t04">
-<span class="topic-name"><strong>04.</strong> Short-Horizon Momentum Bursts &amp; Micro Mean-Reversion Alpha Engineering</span>
+<span class="topic-name"><strong>04.</strong> Short-Horizon Momentum &amp; Micro Mean-Reversion Features with TA-Lib &amp; polars</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t04" type="radio" value="pending"/>
@@ -1427,7 +1514,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t05">
-<span class="topic-name"><strong>05.</strong> Scalping-Specific Triple-Barrier Labeling (Tight Take-Profit, Stop-Loss &amp; Vertical Time-Stop)</span>
+<span class="topic-name"><strong>05.</strong> Scalping Triple-Barrier Labeling (Tight TP, SL &amp; Vertical Time-Stop) with numba</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t05" type="radio" value="pending"/>
@@ -1444,7 +1531,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t06">
-<span class="topic-name"><strong>06.</strong> High-Speed Tabular &amp; Sequence AI Scalping Models (LightGBM &amp; Lightweight 1D-CNN / GRU)</span>
+<span class="topic-name"><strong>06.</strong> High-Speed Tabular &amp; Sequence Scalping Models with lightgbm &amp; Lightweight PyTorch 1D-CNN/GRU</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t06" type="radio" value="pending"/>
@@ -1461,7 +1548,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t07">
-<span class="topic-name"><strong>07.</strong> Meta-Labeling for Scalping: Filtering Low-Probability Noise &amp; Choppy Micro-Regimes</span>
+<span class="topic-name"><strong>07.</strong> Meta-Labeling for Scalping: Filtering Choppy Micro-Regimes with hmmlearn &amp; lightgbm</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t07" type="radio" value="pending"/>
@@ -1495,7 +1582,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t09">
-<span class="topic-name"><strong>09.</strong> Sub-Second Inference Optimization (Feature Caching &amp; ONNX Runtime for M1/Tick)</span>
+<span class="topic-name"><strong>09.</strong> Sub-Millisecond Inference Optimization with onnx &amp; onnxruntime</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t09" type="radio" value="pending"/>
@@ -1529,7 +1616,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t11">
-<span class="topic-name"><strong>11.</strong> High-Frequency Session Targeting (London Open, NY Open &amp; Killzone Liquidity Windows)</span>
+<span class="topic-name"><strong>11.</strong> High-Frequency Killzone Targeting (London Open, NY Open &amp; Overlap Windows)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t11" type="radio" value="pending"/>
@@ -1546,7 +1633,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p05_t12">
-<span class="topic-name"><strong>12.</strong> Scalping Risk Controls: Max Trades/Hour, Loss-Streak Cooldown &amp; Slippage Circuit Breaker</span>
+<span class="topic-name"><strong>12.</strong> Scalping Risk Circuit Breakers: Max Trades/Hour, Loss-Streak Cooldown &amp; Slippage Guard</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p05_t12" type="radio" value="pending"/>
@@ -1565,7 +1652,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p05_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Full-AI M1/M5 Scalping System for XAUUSD, US30 &amp; BTC/USDT with orderflow features, spread gatekeeper, ONNX inference &amp; loss-streak circuit breaker.
+<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Full-AI M1/M5 Scalping System for XAUUSD, US30 &amp; BTC using polars, numba, smartmoneyconcepts, LightGBM &amp; onnxruntime.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -1585,9 +1672,22 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 06 — Full-AI Intraday Trading System Mastery (M15 / H1)</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">MetaTrader5</span>
+<span class="lib-chip">ccxt</span>
+<span class="lib-chip">pandas-ta</span>
+<span class="lib-chip">TA-Lib</span>
+<span class="lib-chip">smartmoneyconcepts</span>
+<span class="lib-chip">hmmlearn</span>
+<span class="lib-chip">lightgbm</span>
+<span class="lib-chip">torch</span>
+<span class="lib-chip">transformers (FinBERT)</span>
+<span class="lib-chip">optuna</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p06_t01">
-<span class="topic-name"><strong>01.</strong> Intraday Session Structure: Asian Range, London Open, NY Open &amp; Session Overlap Dynamics</span>
+<span class="topic-name"><strong>01.</strong> Intraday Session Structure: Asian Range, London Open, NY Open &amp; Overlap Dynamics (polars / pandas)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t01" type="radio" value="pending"/>
@@ -1604,7 +1704,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t02">
-<span class="topic-name"><strong>02.</strong> Session High/Low Liquidity Sweeps, Judas Swings &amp; Opening Range Breakout (ORB) Features</span>
+<span class="topic-name"><strong>02.</strong> Session High/Low Liquidity Sweeps, Judas Swings &amp; ORB Features with smartmoneyconcepts</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t02" type="radio" value="pending"/>
@@ -1621,7 +1721,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t03">
-<span class="topic-name"><strong>03.</strong> VWAP, Standard Deviation Bands &amp; Intraday Volume Profile Reversion / Breakout Features</span>
+<span class="topic-name"><strong>03.</strong> VWAP, Standard Deviation Bands &amp; Intraday Volume Profile with pandas-ta &amp; TA-Lib</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t03" type="radio" value="pending"/>
@@ -1638,7 +1738,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t04">
-<span class="topic-name"><strong>04.</strong> Multi-Timeframe AI Confluence (H4/D1 Directional Bias + M15/H1 Precision Entry Models)</span>
+<span class="topic-name"><strong>04.</strong> Multi-Timeframe AI Confluence (H4/D1 Bias + M15/H1 Precision Entry Models)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t04" type="radio" value="pending"/>
@@ -1655,7 +1755,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t05">
-<span class="topic-name"><strong>05.</strong> Intraday Market Regime AI Classifier (Trend Day vs Range Day vs Event-Driven Chop)</span>
+<span class="topic-name"><strong>05.</strong> Intraday Market Regime AI Classifier (Trend Day vs Range Day vs Chop) with hmmlearn</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t05" type="radio" value="pending"/>
@@ -1672,7 +1772,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t06">
-<span class="topic-name"><strong>06.</strong> Macro Calendar &amp; Real-Time News Integration (FOMC, CPI, NFP Filters + FinBERT Sentiment)</span>
+<span class="topic-name"><strong>06.</strong> Macro Calendar &amp; High-Impact News Filtering (FOMC, CPI, NFP) with FinBERT (transformers)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t06" type="radio" value="pending"/>
@@ -1689,7 +1789,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t07">
-<span class="topic-name"><strong>07.</strong> Intraday AI Model Suite: LightGBM + PyTorch LSTM/Transformer Ensemble with Meta-Labeling</span>
+<span class="topic-name"><strong>07.</strong> Intraday AI Model Suite: lightgbm + PyTorch LSTM/Transformer Ensemble with Meta-Labeling</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t07" type="radio" value="pending"/>
@@ -1723,7 +1823,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p06_t09">
-<span class="topic-name"><strong>09.</strong> Dynamic ATR Stop-Loss, Structure-Based Targets, Partial Take-Profit &amp; Break-Even Automation</span>
+<span class="topic-name"><strong>09.</strong> Dynamic ATR Stop-Loss, Structure Targets, Partial Take-Profit &amp; Break-Even Automation</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p06_t09" type="radio" value="pending"/>
@@ -1793,7 +1893,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p06_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Full-AI M15/H1 Intraday Trading System combining Session Liquidity, VWAP, Regime Switching, FinBERT News Filter &amp; Daily Drawdown Protection.
+<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Full-AI M15/H1 Intraday System combining smartmoneyconcepts, pandas-ta, hmmlearn, LightGBM/PyTorch &amp; FinBERT.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -1813,9 +1913,22 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 07 — Full-AI Swing Trading System Mastery (H4 / D1)</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">pyqlib</span>
+<span class="lib-chip">alpaca-py</span>
+<span class="lib-chip">yfinance</span>
+<span class="lib-chip">MetaTrader5</span>
+<span class="lib-chip">arch</span>
+<span class="lib-chip">lightgbm</span>
+<span class="lib-chip">torch</span>
+<span class="lib-chip">transformers (FinBERT)</span>
+<span class="lib-chip">finrl</span>
+<span class="lib-chip">stable-baselines3</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p07_t01">
-<span class="topic-name"><strong>01.</strong> Swing Market Structure: HTF Liquidity Pools, Weekly/Daily Pivots &amp; Multi-Day Volatility Cycles</span>
+<span class="topic-name"><strong>01.</strong> Swing Market Structure: HTF Liquidity Pools &amp; Weekly/Daily Pivots with smartmoneyconcepts</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t01" type="radio" value="pending"/>
@@ -1832,7 +1945,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t02">
-<span class="topic-name"><strong>02.</strong> Cross-Asset Macro Regime Features (DXY, Bond Yields, VIX, Gold &amp; Blue-Chip Sector Strength)</span>
+<span class="topic-name"><strong>02.</strong> Cross-Asset Macro Regime Features (DXY, Yields, VIX, Gold &amp; Blue-Chip Strength) via yfinance &amp; MT5</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t02" type="radio" value="pending"/>
@@ -1849,7 +1962,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t03">
-<span class="topic-name"><strong>03.</strong> Multi-Day Momentum, Trend Continuation &amp; Swing Mean-Reversion Alpha Discovery</span>
+<span class="topic-name"><strong>03.</strong> Multi-Day Momentum, Trend Continuation &amp; Swing Mean-Reversion Alpha with TA-Lib &amp; pandas-ta</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t03" type="radio" value="pending"/>
@@ -1866,7 +1979,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t04">
-<span class="topic-name"><strong>04.</strong> GARCH Volatility Forecasting &amp; Wide-Stop Regime Adaptation for Multi-Day Holds</span>
+<span class="topic-name"><strong>04.</strong> GARCH Volatility Forecasting &amp; Wide-Stop Regime Adaptation with arch</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t04" type="radio" value="pending"/>
@@ -1883,7 +1996,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t05">
-<span class="topic-name"><strong>05.</strong> Swing Horizon Triple-Barrier &amp; Multi-Day Return Forecasting (Qlib + LightGBM + Transformer)</span>
+<span class="topic-name"><strong>05.</strong> Swing Horizon Triple-Barrier &amp; Return Forecasting with pyqlib, lightgbm &amp; PyTorch Transformer</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t05" type="radio" value="pending"/>
@@ -1900,7 +2013,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t06">
-<span class="topic-name"><strong>06.</strong> FinBERT Macro News, Central Bank Speech &amp; Blue-Chip Earnings Sentiment Fusion</span>
+<span class="topic-name"><strong>06.</strong> Macro News, Central Bank Speech &amp; Blue-Chip Earnings Sentiment Fusion with FinBERT (transformers)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t06" type="radio" value="pending"/>
@@ -1917,7 +2030,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t07">
-<span class="topic-name"><strong>07.</strong> Overnight Gap Risk, Weekend Gap Protection &amp; Earnings/Event Blackout Rules</span>
+<span class="topic-name"><strong>07.</strong> Overnight Gap Risk, Weekend Protection &amp; Earnings/Event Blackout Rules</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t07" type="radio" value="pending"/>
@@ -1934,7 +2047,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t08">
-<span class="topic-name"><strong>08.</strong> Forex Overnight Swap &amp; Crypto Perpetual Funding Rate Cost Optimization</span>
+<span class="topic-name"><strong>08.</strong> Forex Overnight Swap &amp; Crypto Perpetual Funding Rate Cost Optimization (ccxt + MT5)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t08" type="radio" value="pending"/>
@@ -1985,7 +2098,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t11">
-<span class="topic-name"><strong>11.</strong> Correlation-Adjusted Swing Position Sizing &amp; Portfolio Heat Limits</span>
+<span class="topic-name"><strong>11.</strong> Correlation-Adjusted Swing Position Sizing &amp; Portfolio Heat Limits with scipy &amp; numpy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t11" type="radio" value="pending"/>
@@ -2002,7 +2115,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p07_t12">
-<span class="topic-name"><strong>12.</strong> FinRL Reinforcement Learning Agents for Multi-Day Swing Position &amp; Risk Management</span>
+<span class="topic-name"><strong>12.</strong> Multi-Day Swing Position &amp; Risk Management Agents with finrl &amp; stable-baselines3 (PPO / SAC)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p07_t12" type="radio" value="pending"/>
@@ -2021,7 +2134,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p07_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Full-AI H4/D1 Swing Trading System across Blue-Chip Stocks, XAUUSD, Forex &amp; Crypto with Qlib Alpha, GARCH volatility sizing &amp; FinBERT macro sentiment.
+<strong>Capstone Project (Trading Engine):</strong> Build an end-to-end Full-AI H4/D1 Swing System across Blue-Chip Stocks, XAUUSD, Forex &amp; Crypto using pyqlib, arch, FinBERT &amp; FinRL.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -2041,6 +2154,15 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 08 — Backtesting &amp; Trading Engine Core Architecture</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">vectorbt</span>
+<span class="lib-chip">backtrader</span>
+<span class="lib-chip">backtesting.py</span>
+<span class="lib-chip">nautilus_trader</span>
+<span class="lib-chip">numba</span>
+<span class="lib-chip">polars</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p08_t01">
 <span class="topic-name"><strong>01.</strong> Event-Driven Trading Engine Architecture (DataFeed → Signal → Risk → Order → Execution)</span>
@@ -2060,7 +2182,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t02">
-<span class="topic-name"><strong>02.</strong> Vectorized vs Event-Driven Backtesting Trade-Offs</span>
+<span class="topic-name"><strong>02.</strong> Vectorized vs Event-Driven Backtesting Trade-Offs (vectorbt vs nautilus_trader)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t02" type="radio" value="pending"/>
@@ -2077,7 +2199,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t03">
-<span class="topic-name"><strong>03.</strong> Ultra-Fast Vectorized Hypothesis &amp; Parameter Screening with VectorBT</span>
+<span class="topic-name"><strong>03.</strong> Ultra-Fast Vectorized Hypothesis &amp; Parameter Screening with vectorbt &amp; numba</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t03" type="radio" value="pending"/>
@@ -2094,7 +2216,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t04">
-<span class="topic-name"><strong>04.</strong> Event-Driven Strategy &amp; Order Simulation with Backtrader / Backtesting.py</span>
+<span class="topic-name"><strong>04.</strong> Event-Driven Strategy &amp; Order Simulation with backtrader &amp; backtesting.py</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t04" type="radio" value="pending"/>
@@ -2111,7 +2233,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t05">
-<span class="topic-name"><strong>05.</strong> High-Performance Institutional Event Engine with NautilusTrader</span>
+<span class="topic-name"><strong>05.</strong> High-Performance Institutional Rust/Python Engine with nautilus_trader</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t05" type="radio" value="pending"/>
@@ -2128,7 +2250,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t06">
-<span class="topic-name"><strong>06.</strong> Tick-Level &amp; Multi-Timeframe Bar Replay without Look-Ahead Bias</span>
+<span class="topic-name"><strong>06.</strong> Tick-Level &amp; Multi-Timeframe Bar Replay without Look-Ahead Bias in nautilus_trader</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t06" type="radio" value="pending"/>
@@ -2162,7 +2284,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t08">
-<span class="topic-name"><strong>08.</strong> Realistic Broker Cost Modelling: Dynamic Spread &amp; Commission</span>
+<span class="topic-name"><strong>08.</strong> Realistic Broker Cost Modelling: Dynamic Spread &amp; Commission in vectorbt / nautilus_trader</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t08" type="radio" value="pending"/>
@@ -2196,7 +2318,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p08_t10">
-<span class="topic-name"><strong>10.</strong> Overnight Swap (Forex/Gold) &amp; Perpetual Funding Rate (Crypto) Modelling</span>
+<span class="topic-name"><strong>10.</strong> Overnight Swap (Forex/Gold) &amp; Perpetual Funding Rate (Crypto) Cost Simulation</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p08_t10" type="radio" value="pending"/>
@@ -2249,7 +2371,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p08_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build a custom Python Event-Driven Trading &amp; Backtesting Engine supporting realistic dynamic spread, slippage, latency, commission &amp; swap/funding costs.
+<strong>Capstone Project (Trading Engine):</strong> Build a unified multi-style backtesting &amp; simulation suite using vectorbt (fast screening) + nautilus_trader / backtrader (realistic tick, spread, slippage &amp; swap simulation).
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -2269,9 +2391,18 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 09 — Active Trading Performance &amp; Risk Analytics</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">quantstats</span>
+<span class="lib-chip">empyrical-reloaded</span>
+<span class="lib-chip">plotly</span>
+<span class="lib-chip">scipy</span>
+<span class="lib-chip">numpy</span>
+<span class="lib-chip">pandas</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p09_t01">
-<span class="topic-name"><strong>01.</strong> Mathematical Expectancy, Win Rate &amp; Payoff Ratio</span>
+<span class="topic-name"><strong>01.</strong> Mathematical Expectancy, Win Rate &amp; Payoff Ratio Analysis with pandas &amp; numpy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t01" type="radio" value="pending"/>
@@ -2288,7 +2419,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t02">
-<span class="topic-name"><strong>02.</strong> Profit Factor &amp; R-Multiple Trade Distribution Analysis</span>
+<span class="topic-name"><strong>02.</strong> Profit Factor &amp; R-Multiple Trade Distribution Visualization with plotly</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t02" type="radio" value="pending"/>
@@ -2305,7 +2436,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t03">
-<span class="topic-name"><strong>03.</strong> Intraday, Daily &amp; Maximum Drawdown Analytics (Account &amp; Prop-Firm Limits)</span>
+<span class="topic-name"><strong>03.</strong> Intraday, Daily &amp; Maximum Drawdown Analytics (Account &amp; Prop-Firm Limits) with quantstats</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t03" type="radio" value="pending"/>
@@ -2322,7 +2453,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t04">
-<span class="topic-name"><strong>04.</strong> Drawdown Duration, Underwater Curves &amp; Recovery Factor</span>
+<span class="topic-name"><strong>04.</strong> Drawdown Duration, Underwater Curves &amp; Recovery Factor with quantstats &amp; plotly</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t04" type="radio" value="pending"/>
@@ -2339,7 +2470,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t05">
-<span class="topic-name"><strong>05.</strong> Consecutive Loss Streaks &amp; Risk of Ruin Probability</span>
+<span class="topic-name"><strong>05.</strong> Consecutive Loss Streaks &amp; Risk of Ruin Probability Modeling with scipy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t05" type="radio" value="pending"/>
@@ -2356,7 +2487,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t06">
-<span class="topic-name"><strong>06.</strong> Risk-Adjusted Metrics: Sharpe, Sortino, Calmar &amp; Omega Ratios</span>
+<span class="topic-name"><strong>06.</strong> Risk-Adjusted Ratios (Sharpe, Sortino, Calmar, Omega) with empyrical-reloaded &amp; quantstats</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t06" type="radio" value="pending"/>
@@ -2390,7 +2521,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t08">
-<span class="topic-name"><strong>08.</strong> Performance Breakdown by Session (Asian/London/NY), Timeframe &amp; Market Regime</span>
+<span class="topic-name"><strong>08.</strong> Performance Breakdown by Session (Asian/London/NY), Timeframe &amp; Regime with pandas &amp; plotly</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t08" type="radio" value="pending"/>
@@ -2407,7 +2538,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t09">
-<span class="topic-name"><strong>09.</strong> Dynamic Fractional Kelly Criterion &amp; Optimal Risk Sizing</span>
+<span class="topic-name"><strong>09.</strong> Dynamic Fractional Kelly Criterion &amp; Optimal Risk Sizing with scipy.optimize</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t09" type="radio" value="pending"/>
@@ -2441,7 +2572,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p09_t11">
-<span class="topic-name"><strong>11.</strong> Automated Performance Tear Sheets &amp; Reporting with QuantStats</span>
+<span class="topic-name"><strong>11.</strong> 1-Line Automated HTML Tear Sheets &amp; Reporting with quantstats</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p09_t11" type="radio" value="pending"/>
@@ -2460,7 +2591,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p09_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build an automated Active Trading Risk, Drawdown, Session &amp; Execution Quality Analytics Dashboard powered by QuantStats.
+<strong>Capstone Project (Trading Engine):</strong> Build an automated Active Trading Risk, Drawdown, Session &amp; Execution Quality Dashboard powered by quantstats, empyrical-reloaded &amp; plotly.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -2480,9 +2611,18 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 10 — AI Strategy Validation &amp; Robustness Engineering</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">optuna</span>
+<span class="lib-chip">vectorbt</span>
+<span class="lib-chip">scikit-learn</span>
+<span class="lib-chip">arch</span>
+<span class="lib-chip">scipy</span>
+<span class="lib-chip">shap</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p10_t01">
-<span class="topic-name"><strong>01.</strong> Detecting Overfitting &amp; Curve-Fitting in AI Trading Models</span>
+<span class="topic-name"><strong>01.</strong> Detecting Overfitting &amp; Curve-Fitting in AI Trading Models with optuna &amp; vectorbt</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t01" type="radio" value="pending"/>
@@ -2516,7 +2656,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t03">
-<span class="topic-name"><strong>03.</strong> Multiple Hypothesis Testing &amp; Deflated Sharpe Ratio (DSR)</span>
+<span class="topic-name"><strong>03.</strong> Multiple Hypothesis Testing &amp; Deflated Sharpe Ratio (DSR) with scipy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t03" type="radio" value="pending"/>
@@ -2533,7 +2673,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t04">
-<span class="topic-name"><strong>04.</strong> Anchored &amp; Rolling Walk-Forward Analysis (WFA)</span>
+<span class="topic-name"><strong>04.</strong> Anchored &amp; Rolling Walk-Forward Analysis (WFA) with vectorbt &amp; scikit-learn</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t04" type="radio" value="pending"/>
@@ -2550,7 +2690,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t05">
-<span class="topic-name"><strong>05.</strong> Combinatorial Purged Cross-Validation (CPCV) for Financial ML</span>
+<span class="topic-name"><strong>05.</strong> Combinatorial Purged Cross-Validation (CPCV) for Financial ML with scikit-learn</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t05" type="radio" value="pending"/>
@@ -2567,7 +2707,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t06">
-<span class="topic-name"><strong>06.</strong> Feature &amp; Hyperparameter Stability Analysis (Optuna)</span>
+<span class="topic-name"><strong>06.</strong> Hyperparameter Sensitivity &amp; Feature Stability Analysis with optuna &amp; shap</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t06" type="radio" value="pending"/>
@@ -2584,7 +2724,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t07">
-<span class="topic-name"><strong>07.</strong> Monte Carlo Trade-Order Resampling &amp; Worst-Case Drawdown Bounds</span>
+<span class="topic-name"><strong>07.</strong> Monte Carlo Trade-Order Resampling &amp; Worst-Case Drawdown Bounds with numpy &amp; scipy</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t07" type="radio" value="pending"/>
@@ -2601,7 +2741,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t08">
-<span class="topic-name"><strong>08.</strong> Block Bootstrap Analysis for Time-Series Dependency Preservation</span>
+<span class="topic-name"><strong>08.</strong> Stationary &amp; Block Bootstrap Analysis for Time-Series Dependency with arch.bootstrap</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t08" type="radio" value="pending"/>
@@ -2618,7 +2758,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t09">
-<span class="topic-name"><strong>09.</strong> Regime-Based Out-of-Sample Stress Testing (Trends, Chop &amp; Market Crashes)</span>
+<span class="topic-name"><strong>09.</strong> Regime-Based Out-of-Sample Stress Testing (Trends, Chop &amp; Market Crashes) with hmmlearn</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t09" type="radio" value="pending"/>
@@ -2635,7 +2775,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t10">
-<span class="topic-name"><strong>10.</strong> Scalping Stress Testing: 2x Spread, Extra Latency &amp; Slippage Shock Tests</span>
+<span class="topic-name"><strong>10.</strong> Scalping Stress Testing: 2x Spread, Extra Latency &amp; Slippage Shock Tests in vectorbt</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t10" type="radio" value="pending"/>
@@ -2652,7 +2792,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p10_t11">
-<span class="topic-name"><strong>11.</strong> Go / No-Go Statistical Deployment Checklist</span>
+<span class="topic-name"><strong>11.</strong> Automated Go / No-Go Statistical Deployment Gatekeeper</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p10_t11" type="radio" value="pending"/>
@@ -2671,7 +2811,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p10_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Build an automated Walk-Forward, CPCV, Monte Carlo &amp; Spread-Shock AI Strategy Validation Framework with a Go/No-Go report.
+<strong>Capstone Project (Trading Engine):</strong> Build an automated Walk-Forward, CPCV, Optuna Stability, Monte Carlo &amp; Spread-Shock Validation Suite using vectorbt, optuna, arch &amp; scipy.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -2691,9 +2831,21 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 11 — MLOps &amp; Low-Latency AI Model Serving</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">onnxruntime</span>
+<span class="lib-chip">fastapi</span>
+<span class="lib-chip">uvicorn</span>
+<span class="lib-chip">mlflow</span>
+<span class="lib-chip">evidently</span>
+<span class="lib-chip">redis</span>
+<span class="lib-chip">docker</span>
+<span class="lib-chip">loguru</span>
+<span class="lib-chip">python-telegram-bot</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p11_t01">
-<span class="topic-name"><strong>01.</strong> Model Serialization &amp; Ultra-Fast Inference with ONNX Runtime (Scalping Latency)</span>
+<span class="topic-name"><strong>01.</strong> Model Export &amp; Sub-Millisecond Inference with onnx &amp; onnxruntime (Scalping Speed)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t01" type="radio" value="pending"/>
@@ -2710,7 +2862,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t02">
-<span class="topic-name"><strong>02.</strong> Feature Store &amp; Live-vs-Offline Feature Parity (Zero Training-Serving Skew)</span>
+<span class="topic-name"><strong>02.</strong> Real-Time Feature Caching &amp; Live-vs-Offline Feature Parity with redis &amp; polars</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t02" type="radio" value="pending"/>
@@ -2727,7 +2879,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t03">
-<span class="topic-name"><strong>03.</strong> Model Versioning, Artifact Registry &amp; Experiment Tracking (MLflow)</span>
+<span class="topic-name"><strong>03.</strong> Model Versioning, Artifact Registry &amp; Experiment Tracking with mlflow</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t03" type="radio" value="pending"/>
@@ -2744,7 +2896,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t04">
-<span class="topic-name"><strong>04.</strong> Low-Latency Prediction Microservice with FastAPI &amp; WebSockets</span>
+<span class="topic-name"><strong>04.</strong> Low-Latency Prediction Microservice with fastapi, uvicorn &amp; websockets</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t04" type="radio" value="pending"/>
@@ -2778,7 +2930,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t06">
-<span class="topic-name"><strong>06.</strong> Real-Time Feature Distribution &amp; Data Drift Detection</span>
+<span class="topic-name"><strong>06.</strong> Real-Time Feature Distribution &amp; Data Drift Detection with evidently</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t06" type="radio" value="pending"/>
@@ -2795,7 +2947,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t07">
-<span class="topic-name"><strong>07.</strong> Live Concept Drift &amp; AI Signal Alpha Decay Monitoring</span>
+<span class="topic-name"><strong>07.</strong> Live Concept Drift &amp; AI Signal Alpha Decay Monitoring with evidently &amp; mlflow</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t07" type="radio" value="pending"/>
@@ -2812,7 +2964,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t08">
-<span class="topic-name"><strong>08.</strong> Automated Scheduled &amp; Trigger-Based Model Retraining Pipelines</span>
+<span class="topic-name"><strong>08.</strong> Automated Scheduled &amp; Trigger-Based Retraining Pipelines with apscheduler / prefect</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t08" type="radio" value="pending"/>
@@ -2829,7 +2981,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t09">
-<span class="topic-name"><strong>09.</strong> Shadow Deployment &amp; Champion-Challenger Live Model Testing</span>
+<span class="topic-name"><strong>09.</strong> Shadow Deployment &amp; Champion-Challenger Live Model Testing with mlflow</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t09" type="radio" value="pending"/>
@@ -2846,7 +2998,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t10">
-<span class="topic-name"><strong>10.</strong> Structured Logging, Telemetry Metrics &amp; Alerting (Telegram / Discord)</span>
+<span class="topic-name"><strong>10.</strong> Structured Logging, Telemetry &amp; Real-Time Alerts with loguru &amp; python-telegram-bot</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t10" type="radio" value="pending"/>
@@ -2863,7 +3015,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p11_t11">
-<span class="topic-name"><strong>11.</strong> Secrets Management, Broker API Security &amp; Infrastructure Hardening</span>
+<span class="topic-name"><strong>11.</strong> Secrets Management (python-dotenv), Broker API Security &amp; Infrastructure Hardening</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p11_t11" type="radio" value="pending"/>
@@ -2882,7 +3034,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p11_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Deploy a containerized low-latency ONNX + FastAPI + MLflow AI Signal Service with live feature/concept drift detection and Telegram alerts.
+<strong>Capstone Project (Trading Engine):</strong> Deploy a containerized low-latency onnxruntime + fastapi + redis + mlflow + evidently AI Signal Service with Telegram drift alerts.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
@@ -2902,9 +3054,22 @@
 </div>
 <div class="phase-card">
 <div class="phase-title">PHASE 12 — Live Automated Trading Engine &amp; Production Execution</div>
+<div class="lib-bar">
+<span class="lib-label">🧰 Libraries:</span>
+<span class="lib-chip">nautilus_trader</span>
+<span class="lib-chip">MetaTrader5</span>
+<span class="lib-chip">ccxt.pro</span>
+<span class="lib-chip">alpaca-py</span>
+<span class="lib-chip">asyncio</span>
+<span class="lib-chip">redis</span>
+<span class="lib-chip">sqlalchemy</span>
+<span class="lib-chip">loguru</span>
+<span class="lib-chip">streamlit</span>
+<span class="lib-chip">python-telegram-bot</span>
+</div>
 <ol class="topics-list">
 <li class="topic-item status-pending" data-id="at_p12_t01">
-<span class="topic-name"><strong>01.</strong> Production Broker &amp; Exchange Adapters (MT5, ccxt WebSocket &amp; Alpaca)</span>
+<span class="topic-name"><strong>01.</strong> Production Broker &amp; Exchange Adapters with nautilus_trader, MetaTrader5, ccxt.pro &amp; alpaca-py</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t01" type="radio" value="pending"/>
@@ -2921,7 +3086,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t02">
-<span class="topic-name"><strong>02.</strong> Real-Time Tick/Bar Streaming &amp; Live Multi-Timeframe Candle Builder</span>
+<span class="topic-name"><strong>02.</strong> Async Real-Time Tick/Bar Streaming &amp; Live Multi-Timeframe Candle Builder with asyncio &amp; websockets</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t02" type="radio" value="pending"/>
@@ -2938,7 +3103,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t03">
-<span class="topic-name"><strong>03.</strong> Live AI Feature Computation &amp; Sub-Second Inference Integration</span>
+<span class="topic-name"><strong>03.</strong> Live AI Feature Computation &amp; Sub-Second onnxruntime / fastapi Inference Integration</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t03" type="radio" value="pending"/>
@@ -2955,7 +3120,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t04">
-<span class="topic-name"><strong>04.</strong> Order State Machine (Pending → Open → Partial → Filled / Rejected / Cancelled)</span>
+<span class="topic-name"><strong>04.</strong> Order State Machine (Pending → Open → Partial → Filled / Rejected / Cancelled) in nautilus_trader</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t04" type="radio" value="pending"/>
@@ -2972,7 +3137,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t05">
-<span class="topic-name"><strong>05.</strong> Position &amp; Account State Reconciliation with Broker on Every Cycle</span>
+<span class="topic-name"><strong>05.</strong> Persistent Position, Order &amp; Account State Reconciliation with redis &amp; sqlalchemy / sqlite3</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t05" type="radio" value="pending"/>
@@ -2989,7 +3154,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t06">
-<span class="topic-name"><strong>06.</strong> Paper Trading &amp; Live Forward-Testing Validation Protocol</span>
+<span class="topic-name"><strong>06.</strong> Paper Trading &amp; Live Forward-Testing Validation Protocol (MT5 Demo, Alpaca Paper, Crypto Testnet)</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t06" type="radio" value="pending"/>
@@ -3006,7 +3171,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t07">
-<span class="topic-name"><strong>07.</strong> Execution Monitoring: Live Fill Latency, Reject Rate &amp; Slippage Tracking</span>
+<span class="topic-name"><strong>07.</strong> Execution Quality Monitoring: Live Fill Latency, Reject Rate &amp; Slippage Tracking with loguru</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t07" type="radio" value="pending"/>
@@ -3040,7 +3205,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t09">
-<span class="topic-name"><strong>09.</strong> Automated Daily Drawdown Limit, Max Loss &amp; Emergency Kill-Switch</span>
+<span class="topic-name"><strong>09.</strong> Automated Daily Drawdown Limit, Max Loss &amp; Emergency Kill-Switch with python-telegram-bot Control</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t09" type="radio" value="pending"/>
@@ -3057,7 +3222,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t10">
-<span class="topic-name"><strong>10.</strong> Auto-Reconnect, Network Failover, VPS Deployment &amp; Crash State Recovery</span>
+<span class="topic-name"><strong>10.</strong> Auto-Reconnect, Network Failover, Linux/Windows VPS Deployment (Docker / systemd) &amp; Crash Recovery</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t10" type="radio" value="pending"/>
@@ -3091,7 +3256,7 @@
 </div>
 </li>
 <li class="topic-item status-pending" data-id="at_p12_t12">
-<span class="topic-name"><strong>12.</strong> 24/7 Production Monitoring Dashboard &amp; Automated Incident Alerts</span>
+<span class="topic-name"><strong>12.</strong> 24/7 Live Production Monitoring Dashboard with streamlit &amp; plotly + Instant Alerts</span>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">
 <input checked="" name="at_p12_t12" type="radio" value="pending"/>
@@ -3110,7 +3275,7 @@
 </ol>
 <div class="projects"><div class="project-row project-trading status-pending" data-id="at_p12_proj01">
 <div class="project-info">
-<strong>Capstone Project (Trading Engine):</strong> Launch an end-to-end 24/7 Full-AI Systematic Live Trading Engine executing Scalping, Intraday &amp; Swing strategies across MT5, Crypto &amp; Blue-Chip Stocks.
+<strong>Capstone Project (Trading Engine):</strong> Launch an end-to-end 24/7 Full-AI Systematic Live Trading Engine powered by nautilus_trader, MetaTrader5, ccxt.pro, alpaca-py, onnxruntime, redis &amp; streamlit.
 </div>
 <div class="radio-checker-group">
 <label class="radio-label radio-pending" title="Not Started">

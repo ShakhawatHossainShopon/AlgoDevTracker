@@ -1,20 +1,22 @@
 # Phase 05: Full-AI Scalping Trading System Mastery (M1 / M5 / Tick)
 
-> Ultra-fast AI scalping across Gold (XAUUSD), Indices (US30/NAS100), Crypto & Major Forex using microstructure, orderflow & low-latency models.
+> Ultra-fast library-powered AI scalping across Gold, US30/NAS100, Crypto & Forex with polars, numba, LightGBM & ONNX Runtime.
+
+**🧰 Core Libraries:** `MetaTrader5` · `ccxt.pro` · `polars` · `numba` · `smartmoneyconcepts` · `TA-Lib` · `lightgbm` · `torch` · `onnxruntime`
 
 ## 📚 Syllabus Topics Covered
-- [ ] Scalping Market Mechanics: Tick Frequency, Bid-Ask Spread & Fee Survival Math
-- [ ] L1/L2 Order Book Imbalance, Bid-Ask Pressure & Trade Tape Delta Features
-- [ ] M1/M5 Micro-Liquidity Sweeps, Equal Highs/Lows & Stop-Hunt Detection
-- [ ] Short-Horizon Momentum Bursts & Micro Mean-Reversion Alpha Engineering
-- [ ] Scalping-Specific Triple-Barrier Labeling (Tight Take-Profit, Stop-Loss & Vertical Time-Stop)
-- [ ] High-Speed Tabular & Sequence AI Scalping Models (LightGBM & Lightweight 1D-CNN / GRU)
-- [ ] Meta-Labeling for Scalping: Filtering Low-Probability Noise & Choppy Micro-Regimes
+- [ ] Scalping Market Mechanics: Tick Frequency, Dynamic Spread & Fee Survival Math (polars + numba)
+- [ ] L1/L2 Order Book Imbalance & Trade Tape Delta Features with ccxt.pro & numpy
+- [ ] M1/M5 Micro-Liquidity Sweeps & Stop-Hunt Detection with smartmoneyconcepts & numba
+- [ ] Short-Horizon Momentum & Micro Mean-Reversion Features with TA-Lib & polars
+- [ ] Scalping Triple-Barrier Labeling (Tight TP, SL & Vertical Time-Stop) with numba
+- [ ] High-Speed Tabular & Sequence Scalping Models with lightgbm & Lightweight PyTorch 1D-CNN/GRU
+- [ ] Meta-Labeling for Scalping: Filtering Choppy Micro-Regimes with hmmlearn & lightgbm
 - [ ] Dynamic Spread Gatekeeper, Volatility Spike Filter & News-Blackout Guard
-- [ ] Sub-Second Inference Optimization (Feature Caching & ONNX Runtime for M1/Tick)
+- [ ] Sub-Millisecond Inference Optimization with onnx & onnxruntime
 - [ ] Precision Scalping Execution: Limit vs Market Entry, Micro-Trailing & Time-Based Exits
-- [ ] High-Frequency Session Targeting (London Open, NY Open & Killzone Liquidity Windows)
-- [ ] Scalping Risk Controls: Max Trades/Hour, Loss-Streak Cooldown & Slippage Circuit Breaker
+- [ ] High-Frequency Killzone Targeting (London Open, NY Open & Overlap Windows)
+- [ ] Scalping Risk Circuit Breakers: Max Trades/Hour, Loss-Streak Cooldown & Slippage Guard
 
 ## 🚀 Capstone Project
-- **Trading System Capstone:** Build an end-to-end Full-AI M1/M5 Scalping System for XAUUSD, US30 & BTC/USDT with orderflow features, spread gatekeeper, ONNX inference & loss-streak circuit breaker.
+- **Trading System Capstone:** Build an end-to-end Full-AI M1/M5 Scalping System for XAUUSD, US30 & BTC using polars, numba, smartmoneyconcepts, LightGBM & onnxruntime.

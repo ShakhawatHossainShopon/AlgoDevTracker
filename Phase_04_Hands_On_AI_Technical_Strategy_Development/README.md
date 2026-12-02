@@ -1,21 +1,23 @@
 # Phase 04: Hands-On AI + Technical Strategy Foundations
 
-> Core step-by-step methodology to combine Technicals, Liquidity, ML, Deep Learning, NLP & RL into systematic strategies.
+> Library-first workflow combining Technicals, Liquidity, Scikit-learn, LightGBM/XGBoost, PyTorch/TensorFlow, FinBERT & FinRL.
+
+**🧰 Core Libraries:** `scikit-learn` · `lightgbm` · `xgboost` · `catboost` · `torch` · `tensorflow` · `optuna` · `shap` · `finrl` · `stable-baselines3`
 
 ## 📚 Syllabus Topics Covered
-- [ ] Strategy Research Workflow: From Market Hypothesis to Testable AI Rules
-- [ ] Technical & Liquidity Feature Engineering (Market Structure, Sweeps, VWAP, ATR & Confluence)
-- [ ] Framing the AI Task: Classification (Triple-Barrier Direction) vs Regression (Return / Volatility)
-- [ ] First End-to-End AI Strategy (Hands-On): Technical Features + LightGBM / XGBoost / Scikit-learn
-- [ ] Deep Learning Strategy Build (Hands-On): PyTorch / TensorFlow Sequence Models (LSTM/Transformer)
-- [ ] News & Macro Signal Fusion: Integrating FinBERT Sentiment & High-Impact Event Filters
-- [ ] Probability-to-Signal Engineering: Confidence Thresholds, Calibration & No-Trade Zones
-- [ ] Meta-Labeling Architecture: Technical/Liquidity Setup Trigger + AI Win-Probability Filter
-- [ ] Multi-Model Ensemble & Regime-Adaptive AI Routing (Trending vs Ranging vs High-Volatility)
-- [ ] Precision Entry Timing & Dynamic ATR / Structure-Based Stop-Loss & Take-Profit Design
-- [ ] Active Trade Management: Partial Take-Profit, Break-Even, Time-Stop & Dynamic Trailing Stop
-- [ ] Volatility-Targeted Position Sizing & Cross-Asset Exposure Caps (Forex/Gold/Indices Guard)
-- [ ] Reinforcement Learning Strategy Foundations with FinRL (PPO / SAC / A2C Agents)
+- [ ] Strategy Research Workflow: From Market Hypothesis to Reproducible Pipeline (scikit-learn Pipeline)
+- [ ] Technical & Liquidity Feature Fusion (TA-Lib + pandas-ta + smartmoneyconcepts)
+- [ ] Framing the AI Task: Triple-Barrier Classification vs Return/Volatility Regression
+- [ ] First End-to-End AI Strategy (Hands-On) with scikit-learn, lightgbm & xgboost
+- [ ] Deep Learning Strategy Build (Hands-On) with PyTorch (torch.nn) & TensorFlow / Keras
+- [ ] News & Macro Signal Fusion with Hugging Face transformers (FinBERT)
+- [ ] Probability Calibration & Threshold Tuning with scikit-learn (CalibratedClassifierCV) & optuna
+- [ ] Meta-Labeling Architecture: Technical Trigger + Secondary lightgbm / catboost Win-Filter
+- [ ] Multi-Model Ensemble & Regime-Adaptive Routing (Voting/Stacking + hmmlearn)
+- [ ] Dynamic ATR & Structure-Based Stop-Loss / Take-Profit Design (TA-Lib ATR + smartmoneyconcepts)
+- [ ] Active Trade Management Logic: Partial TP, Break-Even, Time-Stop & Trailing Stop
+- [ ] Volatility-Targeted Position Sizing & Correlated Exposure Caps (numpy + scipy)
+- [ ] Reinforcement Learning Strategy Foundations with FinRL, gymnasium & stable-baselines3 (PPO / SAC / A2C)
 
 ## 🚀 Capstone Project
-- **Trading System Capstone:** Build a modular AI + Technical Strategy Framework supporting Meta-Labeling, Ensemble Fusion, Dynamic ATR SL/TP & Volatility Position Sizing.
+- **Trading System Capstone:** Build a modular library-driven AI + Technical Strategy Framework integrating TA-Lib, smartmoneyconcepts, LightGBM, PyTorch, Optuna & FinRL.
