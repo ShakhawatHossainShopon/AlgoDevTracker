@@ -5,7 +5,7 @@ from create_curriculum import SHARED_CSS, SHARED_JS
 from data_new_phase1 import P1_TOPICS
 from data_new_phase2 import P2_TOPICS
 
-BASE_DIR = r"C:\Users\Administrator\Desktop\Machine Learning"
+BASE_DIR = r"C:\Workspace\Machine Learning"
 P1_BASE = os.path.join(BASE_DIR, "Phase_01_Data_Analysis_and_Manipulation", "Topics")
 P2_BASE = os.path.join(BASE_DIR, "Phase_02_Data_Visualization_and_Reporting", "Topics")
 

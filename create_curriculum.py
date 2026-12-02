@@ -3,7 +3,7 @@ import os
 import json
 import re
 
-BASE_DIR = r"C:\Users\Administrator\Desktop\Machine Learning"
+BASE_DIR = r"C:\Workspace\Machine Learning"
 P1_DIR = os.path.join(BASE_DIR, "Phase_01_Python_for_Data_Science", "Topics")
 P2_DIR = os.path.join(BASE_DIR, "Phase_02_Mathematics_for_Data_Science", "Topics")
 

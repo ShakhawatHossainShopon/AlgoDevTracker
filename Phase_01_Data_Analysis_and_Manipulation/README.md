@@ -1,11 +1,13 @@
-# Phase 04: Data Analysis & Manipulation
+# Phase 01: Data Analysis & Manipulation
 
 ## 📚 Syllabus Topics Covered
-- [ ] NumPy Fundamentals
-- [ ] NumPy Arrays
-- [ ] Array Indexing and Slicing
-- [ ] Broadcasting
-- [ ] Vectorization
+- [x] NumPy Fundamentals
+- [x] NumPy Arrays
+- [x] Array Indexing and Slicing
+- [x] Broadcasting
+- [x] Vectorization
+- [ ] Aggregation
+- [ ] Linear Algebra by NumPy
 - [ ] Pandas Fundamentals
 - [ ] Series and DataFrames
 - [ ] Data Selection and Filtering
