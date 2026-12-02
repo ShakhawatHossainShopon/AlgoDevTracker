@@ -1,4 +1,4 @@
-# Phase 07: AI Strategy Validation & Robustness Engineering
+# Phase 10: AI Strategy Validation & Robustness Engineering
 
 > Eliminating curve-fitting and fragile models via Walk-Forward Analysis, CPCV, Monte Carlo resampling & scalping spread-shock stress tests.
 

@@ -1,4 +1,4 @@
-# Phase 06: Active Trading Performance & Risk Analytics
+# Phase 09: Active Trading Performance & Risk Analytics
 
 > Deep active-trading metrics: expectancy, R-multiples, intraday/daily drawdown, execution drag, session breakdown & QuantStats.
 

@@ -1,4 +1,4 @@
-# Phase 09: Live Automated Trading Engine & Production Execution
+# Phase 12: Live Automated Trading Engine & Production Execution
 
 > 24/7 production automated trading engine across MT5, ccxt & Alpaca with Order State Machine, Kill-Switch & crash recovery.
 
