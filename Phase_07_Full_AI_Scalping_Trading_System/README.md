@@ -1,4 +1,4 @@
-# Phase 05: Full-AI Scalping Trading System Mastery (M1 / M5 / Tick)
+# Phase 07: Full-AI Scalping Trading System Mastery (M1 / M5 / Tick)
 
 > Ultra-fast library-powered AI scalping across Gold, US30/NAS100, Crypto & Forex with polars, numba, LightGBM & ONNX Runtime.
 

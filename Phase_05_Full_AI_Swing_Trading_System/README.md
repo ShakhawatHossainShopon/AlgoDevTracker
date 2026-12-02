@@ -1,4 +1,4 @@
-# Phase 07: Full-AI Swing Trading System Mastery (H4 / D1)
+# Phase 05: Full-AI Swing Trading System Mastery (H4 / D1)
 
 > Multi-day AI swing trading across Blue-Chip Stocks, Indices, Gold, Forex & Crypto powered by Qlib, arch (GARCH), FinBERT & FinRL.
 
